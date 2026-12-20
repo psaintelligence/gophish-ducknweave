@@ -1,3 +1,13 @@
+# gophish-ducknweave
+
+> [!WARNING]
+> **Deprecated & Archived:** This repository is retired and is no longer actively maintained or receiving security or dependency updates. Upstream `gophish/gophish` has stalled at `v0.12.1` (with known unpatched vulnerabilities and an EOL Go 1.15 / Gulp / Webpack toolchain), and `D3Ext/moded-gophish` is no longer available. Please migrate to an actively maintained alternative:
+> - **[gophish-ng](https://github.com/raginx/gophish-ng)** — an actively maintained, security-hardened fork of GoPhish modernized for current Go toolchains, dependencies, and security fixes (pair with a reverse proxy such as Caddy or Nginx for TLS and bot/crawler filtering if operational stealth is required).
+>
+> The remainder of this README is kept for historical reference.
+
+---
+
 ![gophish logo](https://raw.github.com/gophish/gophish/master/static/images/gophish_purple.png)
 
 Gophish
